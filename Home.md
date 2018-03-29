@@ -7,7 +7,7 @@ https://docs.google.com/spreadsheets/d/1O2voIGr-gsv8yRTLmcasMDxcN1nkIw_-aM2EVm0N
 _(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
 
 **Animation Spec (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPilnUag/edit?usp=sharing  
+https://docs.google.com/spreadsheets/d/1_JmYgvJsewPx31OCk1u5Zvtb0GAU-unWiQESTuBJMvM/edit#gid=1215938242  
   
 **Scaling Redlines (As of 00/00)**  
 https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0  

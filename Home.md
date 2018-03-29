@@ -3,7 +3,7 @@
 ## Specifications  
   
 **Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Zn4w/edit?usp=sharing  
+https://docs.google.com/spreadsheets/d/1O2voIGr-gsv8yRTLmcasMDxcN1nkIw_-aM2EVm0Nv_U/edit#gid=963642978  
 _(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
 
 **Animation Spec (Google Sheet)**  
